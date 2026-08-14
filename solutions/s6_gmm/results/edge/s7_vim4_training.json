@@ -1,0 +1,69 @@
+{
+  "hardware": "Khadas VIM4 (Cortex-A73 @ 2.2 GHz)",
+  "framework": "scikit-learn",
+  "n_seeds": 5,
+  "n_components": 5,
+  "covariance_type": "full",
+  "model_size_kb": 98.5,
+  "train_time_mean_s": 171.0267,
+  "train_time_std_s": 37.0285,
+  "ram_peak_mean_mb": 1566.2,
+  "ram_peak_max_mb": 1567.8,
+  "per_seed": [
+    {
+      "seed": 42,
+      "train_time_s": 137.7089,
+      "converged": true,
+      "n_iter": 18,
+      "ram_peak_mb": 1567.8,
+      "ram_mean_mb": 1270.9,
+      "cpu_peak_pct": 100.0,
+      "cpu_mean_pct": 69.2
+    },
+    {
+      "seed": 43,
+      "train_time_s": 131.5557,
+      "converged": true,
+      "n_iter": 17,
+      "ram_peak_mb": 1561.6,
+      "ram_mean_mb": 1269.1,
+      "cpu_peak_pct": 100.0,
+      "cpu_mean_pct": 69.6
+    },
+    {
+      "seed": 44,
+      "train_time_s": 195.0999,
+      "converged": true,
+      "n_iter": 26,
+      "ram_peak_mb": 1565.9,
+      "ram_mean_mb": 1269.3,
+      "cpu_peak_pct": 100.0,
+      "cpu_mean_pct": 69.5
+    },
+    {
+      "seed": 45,
+      "train_time_s": 230.1795,
+      "converged": true,
+      "n_iter": 31,
+      "ram_peak_mb": 1567.7,
+      "ram_mean_mb": 1271.9,
+      "cpu_peak_pct": 100.0,
+      "cpu_mean_pct": 69.7
+    },
+    {
+      "seed": 46,
+      "train_time_s": 160.5893,
+      "converged": true,
+      "n_iter": 21,
+      "ram_peak_mb": 1567.8,
+      "ram_mean_mb": 1268.4,
+      "cpu_peak_pct": 100.0,
+      "cpu_mean_pct": 69.4
+    }
+  ],
+  "reference": {
+    "train_time_s": 94.05,
+    "model_size_kb": 96.2,
+    "hardware": "AMD Ryzen 9 5900"
+  }
+}

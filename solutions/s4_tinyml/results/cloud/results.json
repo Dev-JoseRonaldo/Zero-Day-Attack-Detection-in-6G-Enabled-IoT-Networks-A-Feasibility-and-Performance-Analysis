@@ -1,0 +1,188 @@
+{
+  "AUC-ROC": 0.9941600368538367,
+  "AUPRC": 0.999968993530934,
+  "F1-Score": 0.9888218237395502,
+  "ZDR": 0.9779515242657364,
+  "Precision": 0.9999364944360105,
+  "FPR": 0.01174318154536461,
+  "TP": 44670414,
+  "FP": 2837,
+  "TN": 238750,
+  "FN": 1007120,
+  "threshold": 1.51570463180542,
+  "n_pca": 20,
+  "train_time_s": 547.6723515987396,
+  "n_epochs": 58,
+  "n_features_raw": 39,
+  "n_features_pearson": 29,
+  "pca_variance_expl": 0.9662224650382996,
+  "pearson_threshold": 0.95,
+  "framework": "pytorch",
+  "per_category": {
+    "Backdoor_Malware": {
+      "ZDR": 0.1423244251087632,
+      "n": 3218,
+      "mean_err": 1564.1297607421875
+    },
+    "BrowserHijacking": {
+      "ZDR": 0.05564089435057177,
+      "n": 5859,
+      "mean_err": 218.84307861328125
+    },
+    "CommandInjection": {
+      "ZDR": 0.09909410242188944,
+      "n": 5409,
+      "mean_err": 219.20547485351562
+    },
+    "DDoS-ACK_Fragmentation": {
+      "ZDR": 0.9999228192039853,
+      "n": 285045,
+      "mean_err": 32740.916015625
+    },
+    "DDoS-HTTP_Flood": {
+      "ZDR": 1.0,
+      "n": 28790,
+      "mean_err": 33138.234375
+    },
+    "DDoS-ICMP_Flood": {
+      "ZDR": 1.0,
+      "n": 7200436,
+      "mean_err": 33395.30859375
+    },
+    "DDoS-ICMP_Fragmentation": {
+      "ZDR": 1.0,
+      "n": 452444,
+      "mean_err": 33265.70703125
+    },
+    "DDoS-PSHACK_FLOOD": {
+      "ZDR": 0.9999973136182216,
+      "n": 4094727,
+      "mean_err": 32863.546875
+    },
+    "DDoS-RSTFINFLOOD": {
+      "ZDR": 1.0,
+      "n": 4045248,
+      "mean_err": 32865.28125
+    },
+    "DDoS-SYN_Flood": {
+      "ZDR": 1.0,
+      "n": 4059097,
+      "mean_err": 32927.0859375
+    },
+    "DDoS-SlowLoris": {
+      "ZDR": 0.999957310565635,
+      "n": 23425,
+      "mean_err": 33004.65625
+    },
+    "DDoS-SynonymousIP_Flood": {
+      "ZDR": 1.0,
+      "n": 3598100,
+      "mean_err": 32926.72265625
+    },
+    "DDoS-TCP_Flood": {
+      "ZDR": 0.9999931073523206,
+      "n": 4497546,
+      "mean_err": 32859.87890625
+    },
+    "DDoS-UDP_Flood": {
+      "ZDR": 0.9999953807798685,
+      "n": 5412169,
+      "mean_err": 32893.546875
+    },
+    "DDoS-UDP_Fragmentation": {
+      "ZDR": 0.9999128601056135,
+      "n": 286895,
+      "mean_err": 32756.625
+    },
+    "DNS_Spoofing": {
+      "ZDR": 0.075983968070299,
+      "n": 178893,
+      "mean_err": 381.3134460449219
+    },
+    "DictionaryBruteForce": {
+      "ZDR": 0.2808481322718922,
+      "n": 13064,
+      "mean_err": 1022.8822021484375
+    },
+    "DoS-HTTP_Flood": {
+      "ZDR": 0.9999721669426778,
+      "n": 71857,
+      "mean_err": 32870.328125
+    },
+    "DoS-SYN_Flood": {
+      "ZDR": 1.0,
+      "n": 2028791,
+      "mean_err": 32929.765625
+    },
+    "DoS-TCP_Flood": {
+      "ZDR": 0.99999101582226,
+      "n": 2671363,
+      "mean_err": 32865.1015625
+    },
+    "DoS-UDP_Flood": {
+      "ZDR": 0.9999938168814108,
+      "n": 3072883,
+      "mean_err": 32896.9375
+    },
+    "MITM-ArpSpoofing": {
+      "ZDR": 0.04815602421783041,
+      "n": 307542,
+      "mean_err": 164.11370849609375
+    },
+    "Mirai-greeth_flood": {
+      "ZDR": 0.9999425272289857,
+      "n": 991774,
+      "mean_err": 32837.6328125
+    },
+    "Mirai-greip_flood": {
+      "ZDR": 0.9999387963368277,
+      "n": 751589,
+      "mean_err": 32867.0625
+    },
+    "Mirai-udpplain": {
+      "ZDR": 0.9999517129006286,
+      "n": 890507,
+      "mean_err": 32834.22265625
+    },
+    "Recon-HostDiscovery": {
+      "ZDR": 0.5777104712860087,
+      "n": 134377,
+      "mean_err": 4.997147560119629
+    },
+    "Recon-OSScan": {
+      "ZDR": 0.2808712024833342,
+      "n": 98255,
+      "mean_err": 260.4295959472656
+    },
+    "Recon-PingSweep": {
+      "ZDR": 0.16268788682581786,
+      "n": 2262,
+      "mean_err": 2146.10986328125
+    },
+    "Recon-PortScan": {
+      "ZDR": 0.39590194815453983,
+      "n": 82283,
+      "mean_err": 351.15863037109375
+    },
+    "SqlInjection": {
+      "ZDR": 0.059877955758962625,
+      "n": 5244,
+      "mean_err": 1019.5761108398438
+    },
+    "Uploading_Attack": {
+      "ZDR": 0.14297124600638977,
+      "n": 1252,
+      "mean_err": 394.1371154785156
+    },
+    "VulnerabilityScan": {
+      "ZDR": 0.09503299905716979,
+      "n": 373344,
+      "mean_err": 26.949405670166016
+    },
+    "XSS": {
+      "ZDR": 0.12922516900676026,
+      "n": 3846,
+      "mean_err": 502.96099853515625
+    }
+  }
+}

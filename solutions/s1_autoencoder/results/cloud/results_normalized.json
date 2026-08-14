@@ -1,0 +1,347 @@
+{
+  "method": "normalized per-feature residuals (Lewandowski & Paffenroth, 2023)",
+  "sigma2_f": {
+    "Header_Length": 0.03250691667199135,
+    "Protocol Type": 0.021068653091788292,
+    "Time_To_Live": 0.058445043861866,
+    "Rate": 0.009696125984191895,
+    "fin_flag_number": 0.0057096355594694614,
+    "syn_flag_number": 0.00979048851877451,
+    "rst_flag_number": 0.004255336243659258,
+    "psh_flag_number": 0.057482123374938965,
+    "ack_flag_number": 0.0154569698497653,
+    "ece_flag_number": 0.013016977347433567,
+    "cwr_flag_number": 0.00643908279016614,
+    "ack_count": 0.01520027406513691,
+    "syn_count": 0.009734295308589935,
+    "fin_count": 0.005875305272638798,
+    "rst_count": 0.004255353007465601,
+    "HTTP": 0.024935616180300713,
+    "HTTPS": 0.07027272880077362,
+    "DNS": 0.02404382824897766,
+    "Telnet": 4.101735839867615e-07,
+    "SMTP": 1.5015366727766377e-07,
+    "SSH": 0.015437103807926178,
+    "IRC": 0.0017280463362112641,
+    "TCP": 0.014766288921236992,
+    "UDP": 0.0173491183668375,
+    "DHCP": 0.00781584158539772,
+    "ARP": 0.0075786481611430645,
+    "ICMP": 0.015585560351610184,
+    "IGMP": 0.00907855574041605,
+    "IPv": 0.007578646764159203,
+    "LLC": 0.007578647695481777,
+    "Tot sum": 0.015724746510386467,
+    "Min": 0.020647374913096428,
+    "Max": 0.033750731498003006,
+    "AVG": 0.016390830278396606,
+    "Std": 0.025166960433125496,
+    "Tot size": 0.016390830278396606,
+    "IAT": 0.047806546092033386,
+    "Number": 0.002494890708476305,
+    "Variance": 0.021136922761797905
+  },
+  "threshold_norm": 10.49309253692627,
+  "threshold_mse": 0.14489121735095978,
+  "fpr_target": 0.01,
+  "global": {
+    "auc_mse": 0.9554440958971403,
+    "auc_norm": 0.9542887929474704,
+    "zdr_mse": 0.7957604898087303,
+    "zdr_norm": 0.7927345834442192,
+    "fpr_mse": 0.011114008618013387,
+    "fpr_norm": 0.010828397223360528
+  },
+  "by_group": {
+    "ZD-1 (DDoS Volumetrico)": {
+      "zdr_mse": 0.9999985714142855,
+      "zdr_norm": 0.9999985714142855,
+      "auc_mse": 0.9999999068886377,
+      "auc_norm": 0.9999999164446385
+    },
+    "ZD-2 (Injecao Web)": {
+      "zdr_mse": 0.0384753672770202,
+      "zdr_norm": 0.03312702085950312,
+      "auc_mse": 0.8426831493653127,
+      "auc_norm": 0.8321437086758513
+    },
+    "ZD-3 (Mirai + Scan)": {
+      "zdr_mse": 0.6210368765773274,
+      "zdr_norm": 0.6128654150628152,
+      "auc_mse": 0.9058666384444036,
+      "auc_norm": 0.9080399476867885
+    },
+    "Outros": {
+      "zdr_mse": 0.6102851913305288,
+      "zdr_norm": 0.5995361016706682,
+      "auc_mse": 0.9276001948128363,
+      "auc_norm": 0.9213200444571439
+    }
+  },
+  "per_category": {
+    "Backdoor_Malware": {
+      "group": "Outros",
+      "n": 3218,
+      "zdr_mse": 0.057178371659415785,
+      "zdr_norm": 0.044437538844002485,
+      "auc_mse": 0.8458466264469658,
+      "auc_norm": 0.828630691593479
+    },
+    "BrowserHijacking": {
+      "group": "Outros",
+      "n": 5859,
+      "zdr_mse": 0.11725550435227855,
+      "zdr_norm": 0.030209933435739886,
+      "auc_mse": 0.8472875253677654,
+      "auc_norm": 0.8251602154480526
+    },
+    "CommandInjection": {
+      "group": "ZD-2 (Injecao Web)",
+      "n": 5409,
+      "zdr_mse": 0.03882418191902385,
+      "zdr_norm": 0.03142909964873359,
+      "auc_mse": 0.8655000246134652,
+      "auc_norm": 0.8438055108453856
+    },
+    "DDoS-ACK_Fragmentation": {
+      "group": "Outros",
+      "n": 100000,
+      "zdr_mse": 1.0,
+      "zdr_norm": 0.99999,
+      "auc_mse": 0.9999988700550939,
+      "auc_norm": 0.9999980029968499
+    },
+    "DDoS-HTTP_Flood": {
+      "group": "Outros",
+      "n": 28790,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999506850162,
+      "auc_norm": 0.9999999256680856
+    },
+    "DDoS-ICMP_Flood": {
+      "group": "ZD-1 (DDoS Volumetrico)",
+      "n": 100000,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999695761774,
+      "auc_norm": 0.9999999455268702
+    },
+    "DDoS-ICMP_Fragmentation": {
+      "group": "Outros",
+      "n": 100000,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.999999733512151,
+      "auc_norm": 0.9999995622694929
+    },
+    "DDoS-PSHACK_FLOOD": {
+      "group": "ZD-1 (DDoS Volumetrico)",
+      "n": 99999,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999933356675,
+      "auc_norm": 0.9999999966885303
+    },
+    "DDoS-RSTFINFLOOD": {
+      "group": "ZD-1 (DDoS Volumetrico)",
+      "n": 100000,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999927562327,
+      "auc_norm": 0.999999990645192
+    },
+    "DDoS-SYN_Flood": {
+      "group": "ZD-1 (DDoS Volumetrico)",
+      "n": 99998,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999879130151,
+      "auc_norm": 0.9999999859261135
+    },
+    "DDoS-SlowLoris": {
+      "group": "Outros",
+      "n": 23425,
+      "zdr_mse": 0.999957310565635,
+      "zdr_norm": 0.999957310565635,
+      "auc_mse": 0.9999757038811383,
+      "auc_norm": 0.9999714232222142
+    },
+    "DDoS-SynonymousIP_Flood": {
+      "group": "Outros",
+      "n": 100000,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999889894737,
+      "auc_norm": 0.9999999808350615
+    },
+    "DDoS-TCP_Flood": {
+      "group": "Outros",
+      "n": 99998,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999717694396,
+      "auc_norm": 0.9999999482991643
+    },
+    "DDoS-UDP_Flood": {
+      "group": "ZD-1 (DDoS Volumetrico)",
+      "n": 100000,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999637811637,
+      "auc_norm": 0.9999999613803723
+    },
+    "DDoS-UDP_Fragmentation": {
+      "group": "Outros",
+      "n": 100000,
+      "zdr_mse": 0.99999,
+      "zdr_norm": 0.99996,
+      "auc_mse": 0.9999992770720278,
+      "auc_norm": 0.9999988828041244
+    },
+    "DNS_Spoofing": {
+      "group": "Outros",
+      "n": 100000,
+      "zdr_mse": 0.08908,
+      "zdr_norm": 0.07441,
+      "auc_mse": 0.7967695522523978,
+      "auc_norm": 0.7811680075293786
+    },
+    "DictionaryBruteForce": {
+      "group": "Outros",
+      "n": 13064,
+      "zdr_mse": 0.2998315982853644,
+      "zdr_norm": 0.27992957746478875,
+      "auc_mse": 0.8576910254300247,
+      "auc_norm": 0.8470107499711332
+    },
+    "DoS-HTTP_Flood": {
+      "group": "Outros",
+      "n": 71857,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999994660627263,
+      "auc_norm": 0.9999993065555182
+    },
+    "DoS-SYN_Flood": {
+      "group": "ZD-1 (DDoS Volumetrico)",
+      "n": 99997,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.999999992259285,
+      "auc_norm": 0.9999999949499079
+    },
+    "DoS-TCP_Flood": {
+      "group": "Outros",
+      "n": 99999,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999625803938,
+      "auc_norm": 0.9999999217665313
+    },
+    "DoS-UDP_Flood": {
+      "group": "ZD-1 (DDoS Volumetrico)",
+      "n": 99999,
+      "zdr_mse": 0.999989999899999,
+      "zdr_norm": 0.999989999899999,
+      "auc_mse": 0.9999994485989225,
+      "auc_norm": 0.9999995399954827
+    },
+    "MITM-ArpSpoofing": {
+      "group": "Outros",
+      "n": 100000,
+      "zdr_mse": 0.07219,
+      "zdr_norm": 0.0503,
+      "auc_mse": 0.8075888496276704,
+      "auc_norm": 0.7889733523947895
+    },
+    "Mirai-greeth_flood": {
+      "group": "ZD-3 (Mirai + Scan)",
+      "n": 99999,
+      "zdr_mse": 0.999989999899999,
+      "zdr_norm": 0.999989999899999,
+      "auc_mse": 0.9999982311785269,
+      "auc_norm": 0.999998000203524
+    },
+    "Mirai-greip_flood": {
+      "group": "ZD-3 (Mirai + Scan)",
+      "n": 100000,
+      "zdr_mse": 1.0,
+      "zdr_norm": 1.0,
+      "auc_mse": 0.9999999711905029,
+      "auc_norm": 0.9999999348474875
+    },
+    "Mirai-udpplain": {
+      "group": "ZD-3 (Mirai + Scan)",
+      "n": 100000,
+      "zdr_mse": 0.99997,
+      "zdr_norm": 0.99997,
+      "auc_mse": 0.9999994544822361,
+      "auc_norm": 0.9999991795916171
+    },
+    "Recon-HostDiscovery": {
+      "group": "ZD-3 (Mirai + Scan)",
+      "n": 100000,
+      "zdr_mse": 0.48787,
+      "zdr_norm": 0.48635,
+      "auc_mse": 0.9113245853667622,
+      "auc_norm": 0.9087763929971397
+    },
+    "Recon-OSScan": {
+      "group": "ZD-3 (Mirai + Scan)",
+      "n": 98255,
+      "zdr_mse": 0.2978779705867386,
+      "zdr_norm": 0.2891252353569793,
+      "auc_mse": 0.7841572500488595,
+      "auc_norm": 0.7932904428250613
+    },
+    "Recon-PingSweep": {
+      "group": "ZD-3 (Mirai + Scan)",
+      "n": 2262,
+      "zdr_mse": 0.14809902740937222,
+      "zdr_norm": 0.11715296198054818,
+      "auc_mse": 0.7864827264359281,
+      "auc_norm": 0.7889074176348712
+    },
+    "Recon-PortScan": {
+      "group": "ZD-3 (Mirai + Scan)",
+      "n": 82283,
+      "zdr_mse": 0.41345113814518186,
+      "zdr_norm": 0.3974697082021803,
+      "auc_mse": 0.8591042504080104,
+      "auc_norm": 0.8653082657078202
+    },
+    "SqlInjection": {
+      "group": "ZD-2 (Injecao Web)",
+      "n": 5244,
+      "zdr_mse": 0.02745995423340961,
+      "zdr_norm": 0.02479023646071701,
+      "auc_mse": 0.8289609008549451,
+      "auc_norm": 0.8370664380335754
+    },
+    "Uploading_Attack": {
+      "group": "Outros",
+      "n": 1252,
+      "zdr_mse": 0.050319488817891375,
+      "zdr_norm": 0.035942492012779555,
+      "auc_mse": 0.85707282327505,
+      "auc_norm": 0.840394771561865
+    },
+    "VulnerabilityScan": {
+      "group": "Outros",
+      "n": 99999,
+      "zdr_mse": 0.07876078760787608,
+      "zdr_norm": 0.07744077440774408,
+      "auc_mse": 0.8293737899980465,
+      "auc_norm": 0.8298159683985628
+    },
+    "XSS": {
+      "group": "ZD-2 (Injecao Web)",
+      "n": 3846,
+      "zdr_mse": 0.04914196567862714,
+      "zdr_norm": 0.04316172646905876,
+      "auc_mse": 0.8335885226275281,
+      "auc_norm": 0.8155591771485933
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# CICIoT2023 is not redistributed here — download it from
+# https://www.unb.ca/cic/datasets/iotdataset-2023.html
+CSV/
+*.pcap.csv
+
+# Replication outputs (the published measurements are committed; new runs
+# should be written under these names so they do not overwrite them)
+*_replication.json
+*.zip

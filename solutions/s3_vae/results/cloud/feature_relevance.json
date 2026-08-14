@@ -1,0 +1,236 @@
+{
+  "Header_Length": {
+    "rank": 22,
+    "err_benign": 0.1693050116300583,
+    "err_attack": 4.7435808181762695,
+    "relevance": 28.017959594726562
+  },
+  "Protocol Type": {
+    "rank": 11,
+    "err_benign": 0.1209293007850647,
+    "err_attack": 13.924445152282715,
+    "relevance": 115.14533996582031
+  },
+  "Time_To_Live": {
+    "rank": 39,
+    "err_benign": 0.7831966876983643,
+    "err_attack": 0.4632483720779419,
+    "relevance": 0.5914840698242188
+  },
+  "Rate": {
+    "rank": 27,
+    "err_benign": 0.5149165391921997,
+    "err_attack": 2.5595345497131348,
+    "relevance": 4.970775604248047
+  },
+  "fin_flag_number": {
+    "rank": 17,
+    "err_benign": 0.43972939252853394,
+    "err_attack": 18.12640953063965,
+    "relevance": 41.221736907958984
+  },
+  "syn_flag_number": {
+    "rank": 12,
+    "err_benign": 0.5279660224914551,
+    "err_attack": 50.19072341918945,
+    "relevance": 95.0643081665039
+  },
+  "rst_flag_number": {
+    "rank": 10,
+    "err_benign": 0.9889777898788452,
+    "err_attack": 128.5760040283203,
+    "relevance": 130.0089874267578
+  },
+  "psh_flag_number": {
+    "rank": 28,
+    "err_benign": 0.8069066405296326,
+    "err_attack": 2.1790339946746826,
+    "relevance": 2.7004785537719727
+  },
+  "ack_flag_number": {
+    "rank": 18,
+    "err_benign": 0.1644456684589386,
+    "err_attack": 5.781458854675293,
+    "relevance": 35.157257080078125
+  },
+  "ece_flag_number": {
+    "rank": 37,
+    "err_benign": 1.3137515783309937,
+    "err_attack": 0.7848660945892334,
+    "relevance": 0.5974234938621521
+  },
+  "cwr_flag_number": {
+    "rank": 29,
+    "err_benign": 1.1340374946594238,
+    "err_attack": 2.0787222385406494,
+    "relevance": 1.8330278396606445
+  },
+  "ack_count": {
+    "rank": 8,
+    "err_benign": 0.16600313782691956,
+    "err_attack": 142.7707977294922,
+    "relevance": 860.0487670898438
+  },
+  "syn_count": {
+    "rank": 5,
+    "err_benign": 0.5279706716537476,
+    "err_attack": 4675.228515625,
+    "relevance": 8855.091796875
+  },
+  "fin_count": {
+    "rank": 7,
+    "err_benign": 0.43975013494491577,
+    "err_attack": 1770.23681640625,
+    "relevance": 4025.551513671875
+  },
+  "rst_count": {
+    "rank": 4,
+    "err_benign": 0.9877393245697021,
+    "err_attack": 10581.1591796875,
+    "relevance": 10712.501953125
+  },
+  "HTTP": {
+    "rank": 25,
+    "err_benign": 0.19573546946048737,
+    "err_attack": 1.4307955503463745,
+    "relevance": 7.309843063354492
+  },
+  "HTTPS": {
+    "rank": 24,
+    "err_benign": 0.3029136061668396,
+    "err_attack": 3.4955339431762695,
+    "relevance": 11.539706230163574
+  },
+  "DNS": {
+    "rank": 30,
+    "err_benign": 0.6306347250938416,
+    "err_attack": 1.0934985876083374,
+    "relevance": 1.7339650392532349
+  },
+  "Telnet": {
+    "rank": 2,
+    "err_benign": 3.193502461775468e-25,
+    "err_attack": 5.172272722120397e-06,
+    "relevance": 5172272.5
+  },
+  "SMTP": {
+    "rank": 1,
+    "err_benign": 1.0773676330406989e-13,
+    "err_attack": 5.778345894213999e-06,
+    "relevance": 5216353.0
+  },
+  "SSH": {
+    "rank": 26,
+    "err_benign": 1.104719638824463,
+    "err_attack": 7.371910095214844,
+    "relevance": 6.673104763031006
+  },
+  "IRC": {
+    "rank": 36,
+    "err_benign": 1.4164656400680542,
+    "err_attack": 1.3458479642868042,
+    "relevance": 0.9501451253890991
+  },
+  "TCP": {
+    "rank": 21,
+    "err_benign": 0.18278595805168152,
+    "err_attack": 5.29450798034668,
+    "relevance": 28.96561622619629
+  },
+  "UDP": {
+    "rank": 23,
+    "err_benign": 0.27923762798309326,
+    "err_attack": 3.6486659049987793,
+    "relevance": 13.066526412963867
+  },
+  "DHCP": {
+    "rank": 34,
+    "err_benign": 1.1103147268295288,
+    "err_attack": 1.543213963508606,
+    "relevance": 1.3898887634277344
+  },
+  "ARP": {
+    "rank": 31,
+    "err_benign": 0.8953750729560852,
+    "err_attack": 1.5243701934814453,
+    "relevance": 1.70249342918396
+  },
+  "ICMP": {
+    "rank": 13,
+    "err_benign": 0.6590187549591064,
+    "err_attack": 48.87390899658203,
+    "relevance": 74.16163635253906
+  },
+  "IGMP": {
+    "rank": 35,
+    "err_benign": 0.6473146080970764,
+    "err_attack": 0.7621046304702759,
+    "relevance": 1.1773326396942139
+  },
+  "IPv": {
+    "rank": 32,
+    "err_benign": 0.8953750729560852,
+    "err_attack": 1.5243700742721558,
+    "relevance": 1.7024933099746704
+  },
+  "LLC": {
+    "rank": 33,
+    "err_benign": 0.8953750729560852,
+    "err_attack": 1.5243700742721558,
+    "relevance": 1.7024933099746704
+  },
+  "Tot sum": {
+    "rank": 14,
+    "err_benign": 0.22602516412734985,
+    "err_attack": 12.878684997558594,
+    "relevance": 56.97898864746094
+  },
+  "Min": {
+    "rank": 38,
+    "err_benign": 0.9579235911369324,
+    "err_attack": 0.5703845024108887,
+    "relevance": 0.5954384207725525
+  },
+  "Max": {
+    "rank": 15,
+    "err_benign": 0.34600234031677246,
+    "err_attack": 19.053525924682617,
+    "relevance": 55.067623138427734
+  },
+  "AVG": {
+    "rank": 20,
+    "err_benign": 0.2262241393327713,
+    "err_attack": 7.044051170349121,
+    "relevance": 31.137487411499023
+  },
+  "Std": {
+    "rank": 16,
+    "err_benign": 0.40041598677635193,
+    "err_attack": 18.341068267822266,
+    "relevance": 45.80503463745117
+  },
+  "Tot size": {
+    "rank": 19,
+    "err_benign": 0.2262241095304489,
+    "err_attack": 7.044051647186279,
+    "relevance": 31.137493133544922
+  },
+  "IAT": {
+    "rank": 6,
+    "err_benign": 0.8529213666915894,
+    "err_attack": 5744.8310546875,
+    "relevance": 6735.4755859375
+  },
+  "Number": {
+    "rank": 3,
+    "err_benign": 1.0079151391983032,
+    "err_attack": 373079.1875,
+    "relevance": 370149.40625
+  },
+  "Variance": {
+    "rank": 9,
+    "err_benign": 0.282828688621521,
+    "err_attack": 43.427433013916016,
+    "relevance": 153.54676818847656
+  }
+}

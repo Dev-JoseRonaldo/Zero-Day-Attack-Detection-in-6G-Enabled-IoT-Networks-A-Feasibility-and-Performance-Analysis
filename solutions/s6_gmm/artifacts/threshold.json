@@ -1,0 +1,20 @@
+{
+  "threshold": -28.615311781631743,
+  "fpr_target": 0.01,
+  "method": "percentile",
+  "percentile": 99.0,
+  "thresholds_multi": {
+    "fpr_01pct": -28.615311781631743,
+    "fpr_05pct": -54.282327713710814,
+    "fpr_10pct": -94.61507927771635
+  },
+  "seed_primary": 42,
+  "by_seed": {
+    "42": -28.615311781631743,
+    "43": -25.63774406370834,
+    "44": -6.461364304848972,
+    "45": -38.2528944983343,
+    "46": -46.491317076320136
+  },
+  "score_convention": "anomaly_score = -score_samples(X); maior = mais anomalo"
+}

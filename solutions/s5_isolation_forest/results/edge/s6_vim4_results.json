@@ -1,0 +1,292 @@
+{
+  "solution": "S6_IsolationForest",
+  "reference_paper": "Lee & Zhang (2025), ACSAC Workshops",
+  "dataset": "CICIoT2023",
+  "protocol": "Zero-Day N\u00edvel 1 (benign-only)",
+  "hardware": "Khadas VIM4 (Amlogic A311D2, Cortex-A73 @ 2.2 GHz)",
+  "deployment": "sklearn CPU (sem TFLite/NPU)",
+  "model": {
+    "path": "models/s6_isolation_forest.joblib",
+    "size_kb": 231.6,
+    "n_estimators": 100,
+    "load_time_ms": 372.63
+  },
+  "threshold": {
+    "value": 0.5443703955622236,
+    "fpr_target": 0.01
+  },
+  "detection_metrics": {
+    "AUC_ROC": 0.9206,
+    "F1_Score": 0.6513,
+    "ZDR_Recall": 0.4833,
+    "FPR": 0.0117,
+    "Precision": 0.9986,
+    "Accuracy": 0.5104,
+    "TP": 2057841,
+    "FP": 2833,
+    "TN": 238754,
+    "FN": 2200193,
+    "threshold": 0.5443703955622236
+  },
+  "per_category": {
+    "Backdoor_Malware": {
+      "ZDR": 0.0991,
+      "n": 3218,
+      "mean_score": 0.45574,
+      "max_score": 0.64955
+    },
+    "BrowserHijacking": {
+      "ZDR": 0.0558,
+      "n": 5859,
+      "mean_score": 0.43379,
+      "max_score": 0.65593
+    },
+    "CommandInjection": {
+      "ZDR": 0.0719,
+      "n": 5409,
+      "mean_score": 0.45589,
+      "max_score": 0.64541
+    },
+    "DDoS-ACK_Fragmentation": {
+      "ZDR": 0.0125,
+      "n": 200000,
+      "mean_score": 0.46067,
+      "max_score": 0.66094
+    },
+    "DDoS-HTTP_Flood": {
+      "ZDR": 0.9488,
+      "n": 28790,
+      "mean_score": 0.60829,
+      "max_score": 0.67858
+    },
+    "DDoS-ICMP_Flood": {
+      "ZDR": 0.3687,
+      "n": 200000,
+      "mean_score": 0.54392,
+      "max_score": 0.68289
+    },
+    "DDoS-ICMP_Fragmentation": {
+      "ZDR": 0.982,
+      "n": 200000,
+      "mean_score": 0.57561,
+      "max_score": 0.69987
+    },
+    "DDoS-PSHACK_FLOOD": {
+      "ZDR": 0.0015,
+      "n": 200000,
+      "mean_score": 0.45117,
+      "max_score": 0.64325
+    },
+    "DDoS-RSTFINFLOOD": {
+      "ZDR": 0.9995,
+      "n": 200000,
+      "mean_score": 0.5872,
+      "max_score": 0.63345
+    },
+    "DDoS-SYN_Flood": {
+      "ZDR": 0.183,
+      "n": 200000,
+      "mean_score": 0.54105,
+      "max_score": 0.6731
+    },
+    "DDoS-SlowLoris": {
+      "ZDR": 0.3936,
+      "n": 23425,
+      "mean_score": 0.51345,
+      "max_score": 0.66675
+    },
+    "DDoS-SynonymousIP_Flood": {
+      "ZDR": 0.2955,
+      "n": 200000,
+      "mean_score": 0.54079,
+      "max_score": 0.61232
+    },
+    "DDoS-TCP_Flood": {
+      "ZDR": 0.0002,
+      "n": 200000,
+      "mean_score": 0.46064,
+      "max_score": 0.62442
+    },
+    "DDoS-UDP_Flood": {
+      "ZDR": 0.9703,
+      "n": 200000,
+      "mean_score": 0.55831,
+      "max_score": 0.65225
+    },
+    "DDoS-UDP_Fragmentation": {
+      "ZDR": 0.9607,
+      "n": 200000,
+      "mean_score": 0.56899,
+      "max_score": 0.70824
+    },
+    "DNS_Spoofing": {
+      "ZDR": 0.1577,
+      "n": 178893,
+      "mean_score": 0.45791,
+      "max_score": 0.6539
+    },
+    "DictionaryBruteForce": {
+      "ZDR": 0.0805,
+      "n": 13064,
+      "mean_score": 0.44914,
+      "max_score": 0.6814
+    },
+    "DoS-HTTP_Flood": {
+      "ZDR": 0.8183,
+      "n": 71857,
+      "mean_score": 0.58392,
+      "max_score": 0.67286
+    },
+    "DoS-SYN_Flood": {
+      "ZDR": 0.4629,
+      "n": 200000,
+      "mean_score": 0.559,
+      "max_score": 0.63192
+    },
+    "DoS-TCP_Flood": {
+      "ZDR": 0.0723,
+      "n": 200000,
+      "mean_score": 0.48111,
+      "max_score": 0.66346
+    },
+    "DoS-UDP_Flood": {
+      "ZDR": 0.9443,
+      "n": 200000,
+      "mean_score": 0.5567,
+      "max_score": 0.6436
+    },
+    "MITM-ArpSpoofing": {
+      "ZDR": 0.154,
+      "n": 200000,
+      "mean_score": 0.44324,
+      "max_score": 0.68415
+    },
+    "Mirai-greeth_flood": {
+      "ZDR": 0.8285,
+      "n": 200000,
+      "mean_score": 0.55118,
+      "max_score": 0.6848
+    },
+    "Mirai-greip_flood": {
+      "ZDR": 0.8565,
+      "n": 200000,
+      "mean_score": 0.55199,
+      "max_score": 0.67508
+    },
+    "Mirai-udpplain": {
+      "ZDR": 0.996,
+      "n": 200000,
+      "mean_score": 0.59084,
+      "max_score": 0.68794
+    },
+    "Recon-HostDiscovery": {
+      "ZDR": 0.4522,
+      "n": 134377,
+      "mean_score": 0.50957,
+      "max_score": 0.68973
+    },
+    "Recon-OSScan": {
+      "ZDR": 0.1368,
+      "n": 98255,
+      "mean_score": 0.45548,
+      "max_score": 0.66944
+    },
+    "Recon-PingSweep": {
+      "ZDR": 0.1357,
+      "n": 2262,
+      "mean_score": 0.44812,
+      "max_score": 0.62985
+    },
+    "Recon-PortScan": {
+      "ZDR": 0.2121,
+      "n": 82283,
+      "mean_score": 0.47701,
+      "max_score": 0.65024
+    },
+    "SqlInjection": {
+      "ZDR": 0.1056,
+      "n": 5244,
+      "mean_score": 0.46511,
+      "max_score": 0.63726
+    },
+    "Uploading_Attack": {
+      "ZDR": 0.123,
+      "n": 1252,
+      "mean_score": 0.46564,
+      "max_score": 0.66436
+    },
+    "VulnerabilityScan": {
+      "ZDR": 0.1074,
+      "n": 200000,
+      "mean_score": 0.46379,
+      "max_score": 0.67703
+    },
+    "XSS": {
+      "ZDR": 0.0913,
+      "n": 3846,
+      "mean_score": 0.45063,
+      "max_score": 0.64988
+    }
+  },
+  "latency_batch1": {
+    "latency_mean_ms": 25.5897,
+    "latency_std_ms": 3.0303,
+    "latency_p50_ms": 24.2142,
+    "latency_p95_ms": 33.004,
+    "latency_p99_ms": 37.6932,
+    "latency_min_ms": 23.8598,
+    "latency_max_ms": 40.0775,
+    "throughput_fps": 39.1,
+    "n_warmup": 50,
+    "n_measure": 500
+  },
+  "batch_sweep": {
+    "batch_1": {
+      "batch_size": 1,
+      "latency_batch_mean_ms": 23.1876,
+      "latency_per_sample_ms": 23.18764,
+      "throughput_fps": 43.1
+    },
+    "batch_10": {
+      "batch_size": 10,
+      "latency_batch_mean_ms": 22.8165,
+      "latency_per_sample_ms": 2.28165,
+      "throughput_fps": 438.3
+    },
+    "batch_100": {
+      "batch_size": 100,
+      "latency_batch_mean_ms": 23.8322,
+      "latency_per_sample_ms": 0.23832,
+      "throughput_fps": 4196.0
+    },
+    "batch_1000": {
+      "batch_size": 1000,
+      "latency_batch_mean_ms": 31.4168,
+      "latency_per_sample_ms": 0.03142,
+      "throughput_fps": 31830.1
+    }
+  },
+  "resources_inference": {
+    "cpu_mean_pct": 13.99,
+    "cpu_peak_pct": 35.7,
+    "ram_peak_mb": 1122.82,
+    "ram_mean_mb": 925.34,
+    "temp_peak_c": 52.7
+  },
+  "resources_latency": {
+    "cpu_mean_pct": 30.9,
+    "cpu_peak_pct": 30.9,
+    "ram_peak_mb": 902.79,
+    "ram_mean_mb": 902.79,
+    "temp_peak_c": 53.0
+  },
+  "eval_time_s": 97.37,
+  "reference_results": {
+    "AUC_ROC": "92.96 \u00b1 1.05%",
+    "F1_Score": "32.99 \u00b1 10.50%",
+    "ZDR_Recall": "20.26 \u00b1 8.10%",
+    "latency_ms": 0.002,
+    "model_size_kb": 857,
+    "hardware": "AMD Ryzen 9 5900"
+  }
+}

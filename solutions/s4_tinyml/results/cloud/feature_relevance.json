@@ -1,0 +1,242 @@
+{
+  "per_component": {
+    "PC1": {
+      "err_benign": 0.3819143772125244,
+      "err_attack": 2766.325927734375,
+      "relevance": 7243.314453125,
+      "explained_var": 0.1911776214838028
+    },
+    "PC2": {
+      "err_benign": 0.3667633831501007,
+      "err_attack": 592.3257446289062,
+      "relevance": 1615.0078125,
+      "explained_var": 0.08877894282341003
+    },
+    "PC3": {
+      "err_benign": 0.11191356182098389,
+      "err_attack": 140.9862060546875,
+      "relevance": 1259.7777099609375,
+      "explained_var": 0.07095439732074738
+    },
+    "PC4": {
+      "err_benign": 0.12511734664440155,
+      "err_attack": 31.122495651245117,
+      "relevance": 248.74644470214844,
+      "explained_var": 0.06380682438611984
+    },
+    "PC5": {
+      "err_benign": 0.35794228315353394,
+      "err_attack": 1787.0301513671875,
+      "relevance": 4992.50927734375,
+      "explained_var": 0.0565640851855278
+    },
+    "PC6": {
+      "err_benign": 0.19739800691604614,
+      "err_attack": 103.28324890136719,
+      "relevance": 523.223388671875,
+      "explained_var": 0.043162066489458084
+    },
+    "PC7": {
+      "err_benign": 0.15642721951007843,
+      "err_attack": 22124.64453125,
+      "relevance": 141437.3125,
+      "explained_var": 0.040929123759269714
+    },
+    "PC8": {
+      "err_benign": 0.17096836864948273,
+      "err_attack": 9720.107421875,
+      "relevance": 56853.25,
+      "explained_var": 0.03799465298652649
+    },
+    "PC9": {
+      "err_benign": 0.10947226732969284,
+      "err_attack": 12328.1123046875,
+      "relevance": 112614.0234375,
+      "explained_var": 0.037396062165498734
+    },
+    "PC10": {
+      "err_benign": 0.05789888650178909,
+      "err_attack": 144702.75,
+      "relevance": 2499232.0,
+      "explained_var": 0.0370979867875576
+    },
+    "PC11": {
+      "err_benign": 0.032932527363300323,
+      "err_attack": 62167.703125,
+      "relevance": 1887729.5,
+      "explained_var": 0.037007734179496765
+    },
+    "PC12": {
+      "err_benign": 0.09761118143796921,
+      "err_attack": 88206.390625,
+      "relevance": 903650.5,
+      "explained_var": 0.0368177704513073
+    },
+    "PC13": {
+      "err_benign": 0.09231565147638321,
+      "err_attack": 2434.431640625,
+      "relevance": 26370.736328125,
+      "explained_var": 0.03632810339331627
+    },
+    "PC14": {
+      "err_benign": 0.0732487291097641,
+      "err_attack": 24922.306640625,
+      "relevance": 340242.15625,
+      "explained_var": 0.03508525341749191
+    },
+    "PC15": {
+      "err_benign": 0.10066456347703934,
+      "err_attack": 4479.0234375,
+      "relevance": 44494.5390625,
+      "explained_var": 0.033826325088739395
+    },
+    "PC16": {
+      "err_benign": 0.2808520495891571,
+      "err_attack": 2559.438232421875,
+      "relevance": 9113.119140625,
+      "explained_var": 0.0315353162586689
+    },
+    "PC17": {
+      "err_benign": 0.16476070880889893,
+      "err_attack": 225.79576110839844,
+      "relevance": 1370.4466552734375,
+      "explained_var": 0.027709437534213066
+    },
+    "PC18": {
+      "err_benign": 0.23889951407909393,
+      "err_attack": 266.05181884765625,
+      "relevance": 1113.65576171875,
+      "explained_var": 0.02228982374072075
+    },
+    "PC19": {
+      "err_benign": 0.23174050450325012,
+      "err_attack": 1504.968505859375,
+      "relevance": 6494.197265625,
+      "explained_var": 0.020400483161211014
+    },
+    "PC20": {
+      "err_benign": 0.43519535660743713,
+      "err_attack": 3152.304443359375,
+      "relevance": 7243.423828125,
+      "explained_var": 0.017360491678118706
+    }
+  },
+  "per_original_feature": {
+    "Header_Length": {
+      "rank": 27,
+      "relevance_norm": 0.0056186243891716
+    },
+    "Protocol Type": {
+      "rank": 20,
+      "relevance_norm": 0.010225687175989151
+    },
+    "Time_To_Live": {
+      "rank": 14,
+      "relevance_norm": 0.016129136085510254
+    },
+    "Rate": {
+      "rank": 6,
+      "relevance_norm": 0.059480633586645126
+    },
+    "fin_flag_number": {
+      "rank": 13,
+      "relevance_norm": 0.024605415761470795
+    },
+    "syn_flag_number": {
+      "rank": 22,
+      "relevance_norm": 0.00929904356598854
+    },
+    "rst_flag_number": {
+      "rank": 5,
+      "relevance_norm": 0.08060673624277115
+    },
+    "psh_flag_number": {
+      "rank": 16,
+      "relevance_norm": 0.014449466951191425
+    },
+    "ack_flag_number": {
+      "rank": 25,
+      "relevance_norm": 0.006814843509346247
+    },
+    "ece_flag_number": {
+      "rank": 24,
+      "relevance_norm": 0.007900822907686234
+    },
+    "cwr_flag_number": {
+      "rank": 19,
+      "relevance_norm": 0.011524255387485027
+    },
+    "HTTP": {
+      "rank": 15,
+      "relevance_norm": 0.014727963134646416
+    },
+    "HTTPS": {
+      "rank": 23,
+      "relevance_norm": 0.009112647734582424
+    },
+    "DNS": {
+      "rank": 12,
+      "relevance_norm": 0.02862340211868286
+    },
+    "Telnet": {
+      "rank": 28,
+      "relevance_norm": 3.6859995275975466e-17
+    },
+    "SMTP": {
+      "rank": 29,
+      "relevance_norm": 1.4044544110582697e-17
+    },
+    "SSH": {
+      "rank": 4,
+      "relevance_norm": 0.08655940741300583
+    },
+    "IRC": {
+      "rank": 7,
+      "relevance_norm": 0.03454793989658356
+    },
+    "UDP": {
+      "rank": 21,
+      "relevance_norm": 0.009966203011572361
+    },
+    "DHCP": {
+      "rank": 3,
+      "relevance_norm": 0.10871516168117523
+    },
+    "ARP": {
+      "rank": 11,
+      "relevance_norm": 0.02966681495308876
+    },
+    "ICMP": {
+      "rank": 9,
+      "relevance_norm": 0.03313343599438667
+    },
+    "IGMP": {
+      "rank": 2,
+      "relevance_norm": 0.13801416754722595
+    },
+    "Tot sum": {
+      "rank": 18,
+      "relevance_norm": 0.013288689777255058
+    },
+    "Min": {
+      "rank": 8,
+      "relevance_norm": 0.03332696482539177
+    },
+    "Max": {
+      "rank": 17,
+      "relevance_norm": 0.013769073411822319
+    },
+    "IAT": {
+      "rank": 26,
+      "relevance_norm": 0.0056823804043233395
+    },
+    "Number": {
+      "rank": 1,
+      "relevance_norm": 0.16312770545482635
+    },
+    "Variance": {
+      "rank": 10,
+      "relevance_norm": 0.03108350746333599
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# Dependencies for re-running inference and on-device training.
+#
+# tools/make_tables.py needs none of these — it reads only the published JSON
+# files with the standard library.
+#
+# Versions are those used to produce the released artifacts. scikit-learn is
+# the one that genuinely matters: joblib refuses to unpickle an estimator saved
+# by an incompatible version, so s5_isolation_forest/artifacts/*.joblib and
+# s6_gmm/artifacts/*.joblib need 1.6.x. Everything else tolerates drift.
+
+numpy>=1.24
+pandas>=2.0
+scikit-learn==1.6.1
+joblib>=1.3
+psutil>=5.9          # resource sampling during the benchmarks
+
+# Inference for S1-S4 (the ONNX models). Not needed for S5/S6.
+onnxruntime>=1.17
+
+# Only for the on-device training scripts (*_vim4_training.py) and for
+# re-exporting the models. Not needed to run inference from the released ONNX.
+# The board ran 2.12.0+cpu; the cloud notebooks ran 2.11-2.12 with CUDA.
+torch>=2.11

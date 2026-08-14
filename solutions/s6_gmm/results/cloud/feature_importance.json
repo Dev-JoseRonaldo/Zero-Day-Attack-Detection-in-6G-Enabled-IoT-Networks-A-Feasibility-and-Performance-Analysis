@@ -1,0 +1,197 @@
+{
+  "Header_Length": {
+    "importance_mean": 0.03324,
+    "importance_std": 0.00415,
+    "rank": 23
+  },
+  "Protocol Type": {
+    "importance_mean": 0.08278,
+    "importance_std": 0.00729,
+    "rank": 13
+  },
+  "Time_To_Live": {
+    "importance_mean": 0.02768,
+    "importance_std": 0.00182,
+    "rank": 24
+  },
+  "Rate": {
+    "importance_mean": 0.00155,
+    "importance_std": 0.00151,
+    "rank": 33
+  },
+  "fin_flag_number": {
+    "importance_mean": 0.04584,
+    "importance_std": 0.00535,
+    "rank": 20
+  },
+  "syn_flag_number": {
+    "importance_mean": 0.05957,
+    "importance_std": 0.00274,
+    "rank": 18
+  },
+  "rst_flag_number": {
+    "importance_mean": 0.00603,
+    "importance_std": 0.0013,
+    "rank": 30
+  },
+  "psh_flag_number": {
+    "importance_mean": 0.00455,
+    "importance_std": 0.00057,
+    "rank": 31
+  },
+  "ack_flag_number": {
+    "importance_mean": 0.15405,
+    "importance_std": 0.00554,
+    "rank": 7
+  },
+  "ece_flag_number": {
+    "importance_mean": 0.00011,
+    "importance_std": 0.00075,
+    "rank": 35
+  },
+  "cwr_flag_number": {
+    "importance_mean": 0.00011,
+    "importance_std": 0.00085,
+    "rank": 34
+  },
+  "ack_count": {
+    "importance_mean": 0.15844,
+    "importance_std": 0.00615,
+    "rank": 6
+  },
+  "syn_count": {
+    "importance_mean": 0.06072,
+    "importance_std": 0.00273,
+    "rank": 17
+  },
+  "fin_count": {
+    "importance_mean": 0.04689,
+    "importance_std": 0.00544,
+    "rank": 19
+  },
+  "rst_count": {
+    "importance_mean": 0.00603,
+    "importance_std": 0.0013,
+    "rank": 29
+  },
+  "HTTP": {
+    "importance_mean": 0.01304,
+    "importance_std": 0.00232,
+    "rank": 25
+  },
+  "HTTPS": {
+    "importance_mean": 0.06339,
+    "importance_std": 0.00209,
+    "rank": 16
+  },
+  "DNS": {
+    "importance_mean": 0.0371,
+    "importance_std": 0.00241,
+    "rank": 22
+  },
+  "Telnet": {
+    "importance_mean": 0.0,
+    "importance_std": 0.0,
+    "rank": 37
+  },
+  "SMTP": {
+    "importance_mean": 0.0,
+    "importance_std": 0.0,
+    "rank": 38
+  },
+  "SSH": {
+    "importance_mean": -0.01104,
+    "importance_std": 0.00209,
+    "rank": 39
+  },
+  "IRC": {
+    "importance_mean": 0.00974,
+    "importance_std": 0.00051,
+    "rank": 26
+  },
+  "TCP": {
+    "importance_mean": 0.17244,
+    "importance_std": 0.00726,
+    "rank": 5
+  },
+  "UDP": {
+    "importance_mean": 0.21365,
+    "importance_std": 0.00618,
+    "rank": 4
+  },
+  "DHCP": {
+    "importance_mean": 0.00817,
+    "importance_std": 0.00179,
+    "rank": 27
+  },
+  "ARP": {
+    "importance_mean": 0.13564,
+    "importance_std": 0.00973,
+    "rank": 10
+  },
+  "ICMP": {
+    "importance_mean": 0.07026,
+    "importance_std": 0.00183,
+    "rank": 15
+  },
+  "IGMP": {
+    "importance_mean": 0.00274,
+    "importance_std": 0.001,
+    "rank": 32
+  },
+  "IPv": {
+    "importance_mean": 0.13583,
+    "importance_std": 0.00974,
+    "rank": 8
+  },
+  "LLC": {
+    "importance_mean": 0.13583,
+    "importance_std": 0.00974,
+    "rank": 9
+  },
+  "Tot sum": {
+    "importance_mean": 0.24351,
+    "importance_std": 0.0063,
+    "rank": 3
+  },
+  "Min": {
+    "importance_mean": 0.00792,
+    "importance_std": 0.00101,
+    "rank": 28
+  },
+  "Max": {
+    "importance_mean": 0.12012,
+    "importance_std": 0.00356,
+    "rank": 11
+  },
+  "AVG": {
+    "importance_mean": 0.37106,
+    "importance_std": 0.00815,
+    "rank": 2
+  },
+  "Std": {
+    "importance_mean": 0.11767,
+    "importance_std": 0.00303,
+    "rank": 12
+  },
+  "Tot size": {
+    "importance_mean": 0.37106,
+    "importance_std": 0.00815,
+    "rank": 1
+  },
+  "IAT": {
+    "importance_mean": 0.08215,
+    "importance_std": 0.00731,
+    "rank": 14
+  },
+  "Number": {
+    "importance_mean": 7e-05,
+    "importance_std": 0.00018,
+    "rank": 36
+  },
+  "Variance": {
+    "importance_mean": 0.03849,
+    "importance_std": 0.00253,
+    "rank": 21
+  }
+}

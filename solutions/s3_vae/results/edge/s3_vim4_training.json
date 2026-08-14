@@ -1,0 +1,28 @@
+{
+  "hardware": "Khadas VIM4 (Cortex-A73 @ 2.2 GHz)",
+  "framework": "PyTorch 2.12.0+cpu",
+  "n_seeds": 1,
+  "train_time_mean_s": 7119.82,
+  "train_time_std_s": 0.0,
+  "ram_peak_mean_mb": 908.5,
+  "ram_peak_max_mb": 908.5,
+  "epochs_mean": 37.0,
+  "n_params": 11271,
+  "per_seed": [
+    {
+      "seed": 42,
+      "train_time_s": 7119.82,
+      "n_epochs": 37,
+      "best_val_loss": 0.642657,
+      "ram_peak_mb": 908.5,
+      "ram_mean_mb": 902.8,
+      "cpu_peak_pct": 81.6,
+      "cpu_mean_pct": 65.1
+    }
+  ],
+  "reference": {
+    "train_time_s": 307.09,
+    "n_epochs": 18,
+    "hardware": "Ryzen 9 5900 + CUDA"
+  }
+}
